@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Galerie interactive - Projet TP</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Galerie interactive accessible</h1>
+    <p>Utilisez la souris ou le clavier (Tab + Entrée / Espace) pour explorer les images.</p>
+  </header>
+
+  <main>
+    <section id="galerie" aria-label="Galerie de photos">
+      <figure>
+        <img src="images/image1.jpeg" alt="Coucher de soleil orange sur la plage avec silhouettes" />
+      </figure>
+
+      <figure>
+        <img src="images/image2.jpeg" alt="Sentier forestier entouré d'arbres verts" />
+       
+      </figure>
+
+      <figure>
+        <img src="images/image3.jpeg" alt="Ville illuminée la nuit avec reflets sur l'eau" />
+     
+      </figure>
+
+      <figure>
+        <img src="images/image4.jpeg" alt="Chaîne de montagnes enneigées sous un ciel bleu clair" />
+       
+      </figure>
+
+      <figure>
+        <img src="images/image5.jpeg" alt="Champ de fleurs sauvages colorées au printemps" />
+        
+      </figure>
+
+      <figure>
+        <img src="images/image6.jpeg" alt="Phare blanc au bord de la mer par beau temps" />
+      </figure>
+    </section>
+  </main>
+
+  <div id="lightbox" class="hidden" role="dialog" aria-modal="true" aria-label="Aperçu de l'image">
+    <button id="closeBtn" aria-label="Fermer la grande image">&times;</button>
+    <img id="lightboxImg" src="" alt="" />
+    <p id="lightboxCaption"></p>
+  </div>
+</body>
+</html>
